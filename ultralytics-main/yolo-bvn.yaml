@@ -1,0 +1,7 @@
+path: bvn
+train: images/train
+val: images/val
+test:
+nc: 1
+names: 
+  0: msk
